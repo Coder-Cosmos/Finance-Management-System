@@ -1,6 +1,6 @@
 # Personal Finance Manager
 
-A comprehensive personal finance management system built with Spring Boot 3.2, providing robust user authentication, transaction management, category management, savings goals, and detailed financial reporting.
+A comprehensive personal finance management system built with Spring Boot 3.2, providing robust user authentication, transaction management, category management, savings goals, and detailed financial reporting
 
 ## Table of Contents
 
